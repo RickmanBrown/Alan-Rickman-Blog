@@ -6,10 +6,12 @@ Para ver, abra `paginas/index.html` no navegador. Não é preciso instalar nada.
 
 ## Estrutura
 
-- `paginas/`: as seis páginas, o `style.css` e o `script.js` (menu e mural)
+- `paginas/`: as sete páginas, o `style.css` e o `script.js` (menu, tema claro/escuro e quiz)
 - `paginas/img/`: fotos e ilustrações
 
-O mural da página Comunidade salva as mensagens no navegador de cada pessoa (localStorage). Para que todos vejam as mesmas mensagens, seria preciso um servidor.
+O botão no cabeçalho alterna entre os modos claro e escuro. A escolha fica salva no navegador; na primeira visita, o site segue o tema do sistema.
+
+As perguntas do quiz ficam na lista `PERGUNTAS`, no início da seção de quiz do `script.js`. A primeira opção de cada pergunta é a certa; o site embaralha a ordem na tela.
 
 ## Créditos das fotos
 
