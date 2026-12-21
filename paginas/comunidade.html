@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="O legado de Alan Rickman e um mural para deixar a sua homenagem.">
+  <title>Legado e Comunidade - Rickman</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Beau+Rivage&family=Cinzel:wght@400..900&family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="menu fixo" id="menu">
+    <a href="index.html" class="logo">RICKMAN</a>
+    <button class="hamburguer" id="hamburguer" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="biografia.html">Biografia</a></li>
+        <li><a href="cinema.html">Cinema</a></li>
+        <li><a href="teatro.html">Teatro</a></li>
+        <li><a href="curiosidades.html">Curiosidades</a></li>
+        <li><a href="comunidade.html" aria-current="page">Comunidade</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="cinema-main">
+
+    <div class="cinema-header">
+      <h1>O Eco que Permanece</h1>
+      <p class="cinema-intro">O que ele deixou, o que disseram dele e um espaço para as suas palavras.</p>
+    </div>
+
+    <section class="legado">
+      <article class="bio-bloco">
+        <h2>Plataforma 9¾</h2>
+        <p>Logo após a sua morte, em janeiro de 2016, fãs ergueram um memorial sob a placa da Plataforma 9¾, na estação King's Cross, em Londres.</p>
+      </article>
+      <article class="bio-bloco">
+        <h2>Novos Atores</h2>
+        <p>Eleito para o conselho da RADA em 1993, foi depois vice-presidente da escola que o formou e participou de seus comitês artístico e de ensino.</p>
+      </article>
+      <article class="bio-bloco">
+        <h2>Causas</h2>
+        <p>Foi patrono da fundação Saving Faces e presidente honorário do International Performers' Aid Trust, que combate a pobreza entre artistas. Um de seus últimos trabalhos foi um vídeo em apoio a refugiados.</p>
+      </article>
+    </section>
+
+    <figure class="memorial">
+      <img src="img/memorial-kings-cross.jpg" alt="Flores, cartas e bilhetes deixados por fãs na estação King's Cross">
+      <figcaption>Flores e cartas deixadas por fãs em King's Cross, em 22 de janeiro de 2016<small class="credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:Alan_Rickman_Memorial_-_Kings_Cross_Station.jpg">lespounder</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></small></figcaption>
+    </figure>
+
+    <section class="tributos" aria-labelledby="titulo-tributos">
+      <h2 class="titulo-secao" id="titulo-tributos">Quem conviveu com ele</h2>
+      <div class="tributos-grid">
+        <figure class="tributo">
+          <blockquote>“Um ator magnífico e um homem maravilhoso.”</blockquote>
+          <figcaption><strong>J.K. Rowling</strong><span>autora de Harry Potter</span></figcaption>
+        </figure>
+        <figure class="tributo">
+          <blockquote>“Me sinto muito sortuda por ter trabalhado e convivido com um homem e ator tão especial.”</blockquote>
+          <figcaption><strong>Emma Watson</strong><span>Hermione em Harry Potter</span></figcaption>
+        </figure>
+        <figure class="tributo">
+          <blockquote>“Mesmo que ele tenha partido, sempre vou ouvir a sua voz.”</blockquote>
+          <figcaption><strong>Rupert Grint</strong><span>Rony em Harry Potter</span></figcaption>
+        </figure>
+        <figure class="tributo">
+          <blockquote>“Aprendi muito com ele.”</blockquote>
+          <figcaption><strong>Emma Thompson</strong><span>parceira em Razão e Sensibilidade e Simplesmente Amor</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="mural" aria-labelledby="titulo-mural">
+      <h2 class="titulo-secao" id="titulo-mural">Deixe a sua homenagem</h2>
+      <p class="mural-aviso">As mensagens ficam salvas só neste navegador. Outros visitantes não conseguem vê-las.</p>
+
+      <form class="mural-form" id="mural-form">
+        <label for="mural-nome">Seu nome</label>
+        <input type="text" id="mural-nome" maxlength="60" autocomplete="name" required>
+
+        <label for="mural-papel">Papel favorito (opcional)</label>
+        <select id="mural-papel">
+          <option value="">Escolha um papel</option>
+          <option>Hans Gruber</option>
+          <option>Xerife de Nottingham</option>
+          <option>Coronel Brandon</option>
+          <option>Alexander Dane</option>
+          <option>Severo Snape</option>
+          <option>Juiz Turpin</option>
+        </select>
+
+        <label for="mural-texto">Sua mensagem</label>
+        <textarea id="mural-texto" rows="5" maxlength="500" required></textarea>
+
+        <button type="submit" class="botao">Publicar no mural</button>
+        <p class="mural-status" id="mural-status" role="status"></p>
+      </form>
+
+      <div class="mural-lista" id="mural-lista"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p>"It is an ancient need to be told stories. But the story needs a great storyteller."</p>
+      <small>&copy; 2026 Tributo a Alan Rickman.</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="800" height="600" role="img" aria-label="Duas taças brindando">
+  <defs><radialGradient id="luz" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#2b2619"/><stop offset="1" stop-color="#080808"/></radialGradient></defs>
+  <rect width="400" height="300" fill="url(#luz)"/>
+  <g fill="none" stroke="#d4af37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M110 105l75 20q-10 42-48 32q-35-12-27-52zM137 157l-18 73M93 223l52 14M290 105l-75 20q10 42 48 32q35-12 27-52zM263 157l18 73M307 223l-52 14"/><path stroke-width="1.5" d="M113 123l66 17M287 123l-66 17M200 108V84M186 111l-10-20M214 111l10-20"/>
+  </g>
+</svg>

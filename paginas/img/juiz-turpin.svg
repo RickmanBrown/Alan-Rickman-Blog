@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="800" height="600" role="img" aria-label="Navalha aberta e poste de barbeiro">
+  <defs><radialGradient id="luz" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#2b2619"/><stop offset="1" stop-color="#080808"/></radialGradient></defs>
+  <rect width="400" height="300" fill="url(#luz)"/>
+  <g fill="none" stroke="#d4af37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M95 60h50M95 240h50M102 60v180M138 60v180M102 95l36-28M102 130l36-28M102 165l36-28M102 200l36-28M102 235l36-28"/><circle cx="120" cy="47" r="12"/><path d="M205 185l85-125q22 8 20 32l-83 107z"/><path d="M216 192q-14 40 50 50q35 5 50-12q-45 0-75-45"/><circle cx="217" cy="191" r="5"/>
+  </g>
+</svg>

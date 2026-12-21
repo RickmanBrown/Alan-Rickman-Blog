@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="800" height="600" role="img" aria-label="Nave espacial entre estrelas">
+  <defs><radialGradient id="luz" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#2b2619"/><stop offset="1" stop-color="#080808"/></radialGradient></defs>
+  <rect width="400" height="300" fill="url(#luz)"/>
+  <g fill="none" stroke="#d4af37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M200 60q38 45 38 120h-76q0-75 38-120zM162 140l-52 60v25l52-30M238 140l52 60v25l-52-30M180 180v22h40v-22"/><circle cx="200" cy="125" r="14"/><path d="M190 215v22M200 215v38M210 215v22"/><g fill="#d4af37" stroke="none"><circle cx="75" cy="70" r="3"/><circle cx="320" cy="55" r="3"/><circle cx="340" cy="140" r="2"/><circle cx="60" cy="160" r="2"/><circle cx="120" cy="105" r="2"/><circle cx="285" cy="100" r="2"/></g>
+  </g>
+</svg>

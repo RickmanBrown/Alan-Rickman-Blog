@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="800" height="600" role="img" aria-label="Coroa de louros entre colunas">
+  <defs><radialGradient id="luz" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#2b2619"/><stop offset="1" stop-color="#080808"/></radialGradient></defs>
+  <rect width="400" height="300" fill="url(#luz)"/>
+  <g fill="none" stroke="#d4af37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 75h50M75 75v165M115 75v165M65 240h60M88 88v140M102 88v140M280 75h50M285 75v165M325 75v165M275 240h60M298 88v140M312 88v140"/><path d="M185 215q-60-40-25-120M215 215q60-40 25-120"/><path d="M160 95q-18-12-14-28q18 8 14 28M152 130q-22-4-26-20q22-2 26 20M154 165q-22 4-32-9q18-12 32 9M168 195q-18 13-32 4q12-17 32-4M240 95q18-12 14-28q-18 8-14 28M248 130q22-4 26-20q-22-2-26 20M246 165q22 4 32-9q-18-12-32 9M232 195q18 13 32 4q-12-17-32-4"/>
+  </g>
+</svg>

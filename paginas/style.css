@@ -1,6 +1,6 @@
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-html, body { width: 100%; min-height: 100%; overflow-x: hidden; background-color: #050505; color: #f4f4f4; }
+html, body { width: 100%; min-height: 100%; overflow-x: clip; background-color: #050505; color: #f4f4f4; }
 
 /* ================= ENTRADA (INDEX) ================= */
 .hero { height: 100vh; width: 100%; background-image: url("img/foto de entrada.png"); background-size: cover; background-position: center; background-repeat: no-repeat; position: relative; display: flex; align-items: center; }
@@ -94,8 +94,8 @@ html, body { width: 100%; min-height: 100%; overflow-x: hidden; background-color
 
 /* ================= RODAPÉ ================= */
 .site-footer { padding: 60px 20px; background-color: #020202; text-align: center; border-top: 1px solid rgba(255,255,255,0.03); }
-.footer-content p { font-family: 'EB Garamond', serif; font-style: italic; color: #666; font-size: 1.2rem; margin-bottom: 15px; }
-.footer-content small { font-family: 'Cinzel', serif; color: #444; font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; }
+.footer-content p { font-family: 'EB Garamond', serif; font-style: italic; color: #9a9a9a; font-size: 1.2rem; margin-bottom: 15px; }
+.footer-content small { font-family: 'Cinzel', serif; color: #858585; font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; }
 
 /* ================= RESPONSIVO - TABLETS ================= */
 @media (max-width: 1024px) { .menu { padding: 28px 40px; } .menu.fixo { padding: 18px 40px; } .nav ul { gap: 24px; } .nav a { font-size: 0.78rem; } .texto-hero { left: 50px; } .texto-hero h1 { font-size: 3.5rem; } .quote-container blockquote { font-size: 2.5rem; } .biografia-conteudo { gap: 40px; } .biografia-header h1 { font-size: 2.8rem; } }
@@ -105,3 +105,69 @@ html, body { width: 100%; min-height: 100%; overflow-x: hidden; background-color
 
 /* ================= RESPONSIVO - CELULARES PEQUENOS ================= */
 @media (max-width: 480px) { .logo { font-size: 1.1rem; } .texto-hero h1 { font-size: 2.2rem; } .texto-hero .subtitle { font-size: 1rem; } .quote-container blockquote { font-size: 1.8rem; } .card { padding: 30px 20px; } .biografia-main { padding: 110px 20px 40px; } .biografia-header h1 { font-size: 2.2rem; } .bio-intro { font-size: 1.2rem; } .bio-bloco p { font-size: 1.15rem; text-align: left; } .bio-coluna-texto .bio-bloco:first-of-type p:first-of-type::first-letter { font-size: 3.5rem; padding-top: 8px; } }
+
+/* ================= COMPLEMENTOS GERAIS ================= */
+.nav a[aria-current="page"] { opacity: 1; color: #d4af37; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid #d4af37; outline-offset: 4px; }
+.credito { display: block; margin-top: 15px; font-family: 'EB Garamond', serif; font-size: 0.95rem; color: #a5a5a5; }
+.credito a { color: inherit; }
+.bio-coluna-foto .credito { text-align: center; }
+.timeline-ano.periodo { font-size: 0.9rem; line-height: 1.2; text-align: center; }
+.texto-abertura { max-width: 760px; margin: 0 auto 60px; font-family: 'EB Garamond', serif; font-size: 1.25rem; line-height: 1.8; color: #d8d8d8; }
+.titulo-secao { font-family: 'Cinzel', serif; font-size: 2rem; font-weight: 500; text-align: center; margin-bottom: 40px; }
+
+/* ================= PÁGINA CURIOSIDADES ================= */
+.curiosidades-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 50px 45px; }
+.curiosidade { border-top: 1px solid rgba(212, 175, 55, 0.35); padding-top: 22px; }
+.curiosidade-tema { font-family: 'EB Garamond', serif; font-style: italic; font-size: 1.1rem; color: #d4af37; }
+.curiosidade h2 { font-family: 'Cinzel', serif; font-size: 1.4rem; font-weight: 500; line-height: 1.35; margin: 6px 0 14px; }
+.curiosidade p { font-family: 'EB Garamond', serif; font-size: 1.2rem; line-height: 1.65; color: #cfcfcf; }
+
+/* ================= PÁGINA COMUNIDADE ================= */
+.legado { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 20px 50px; margin-bottom: 70px; }
+.legado .bio-bloco { margin-bottom: 20px; }
+.legado .bio-bloco h2 { font-size: 1.4rem; }
+.legado .bio-bloco p { font-size: 1.2rem; line-height: 1.65; text-align: left; }
+.tributos { margin-bottom: 100px; }
+.tributos-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 50px; }
+.tributo blockquote { font-family: 'EB Garamond', serif; font-style: italic; font-size: 1.7rem; line-height: 1.4; margin-bottom: 15px; }
+.tributo figcaption { font-family: 'EB Garamond', serif; font-size: 1.1rem; color: #b5b5b5; }
+.tributo strong { display: block; color: #d4af37; font-weight: 500; }
+.mural { max-width: 700px; margin: 0 auto; }
+.mural .titulo-secao { margin-bottom: 12px; }
+.mural-aviso { font-family: 'EB Garamond', serif; font-size: 1.15rem; color: #b5b5b5; text-align: center; margin-bottom: 35px; }
+.mural-form { display: flex; flex-direction: column; font-family: 'EB Garamond', serif; }
+.mural-form label { font-size: 1.15rem; margin-bottom: 8px; }
+.mural-form input, .mural-form select, .mural-form textarea { font: inherit; font-size: 1.15rem; color: #f4f4f4; background-color: #121212; border: 1px solid #6b6b6b; border-radius: 4px; padding: 12px 14px; margin-bottom: 24px; width: 100%; }
+.mural-form textarea { resize: vertical; }
+.botao { align-self: flex-start; font-family: 'Cinzel', serif; font-size: 0.95rem; font-weight: 600; color: #050505; background: #d4af37; border: none; border-radius: 4px; padding: 14px 26px; cursor: pointer; transition: background 0.3s ease; }
+.botao:hover { background: #e8c95c; }
+.mural-status { min-height: 1.6em; margin-top: 14px; font-size: 1.1rem; color: #d4af37; }
+.mural-lista { margin-top: 30px; }
+.mensagem { border-top: 1px solid rgba(255, 255, 255, 0.15); padding: 25px 0; font-family: 'EB Garamond', serif; }
+.mensagem-texto { font-size: 1.25rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.mensagem-autor { margin-top: 10px; font-size: 1.05rem; color: #d4af37; overflow-wrap: anywhere; }
+.mensagem-apagar { margin-top: 6px; padding: 6px 0; font: inherit; font-size: 1rem; color: #b5b5b5; background: none; border: none; text-decoration: underline; cursor: pointer; }
+.mensagem-apagar:hover { color: #fff; }
+
+/* Menu fechado no celular não recebe foco do teclado */
+@media (max-width: 768px) { .nav { visibility: hidden; } .nav.ativo { visibility: visible; } .titulo-secao { font-size: 1.6rem; } .tributo blockquote { font-size: 1.4rem; } }
+@media (max-width: 480px) { .timeline-ano.periodo { font-size: 0.7rem; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
+
+/* Ajustes no celular: silhueta visível na capa e linha do tempo centrada nos círculos */
+@media (max-width: 768px) { .hero { background-position: 75% center; } }
+@media (max-width: 480px) { .timeline-container::after { left: 22.5px; } }
+
+/* ================= GALERIA E MEMORIAL ================= */
+.galeria { margin-top: 70px; }
+.galeria-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 35px 30px; margin-bottom: 45px; }
+.galeria-grid img, .memorial img { width: 100%; display: block; object-fit: cover; border-radius: 4px; border: 1px solid rgba(212, 175, 55, 0.2); filter: grayscale(100%) contrast(1.1); transition: filter 0.8s ease; }
+.galeria-grid img:hover, .memorial img:hover { filter: none; }
+.retratos img { aspect-ratio: 4 / 5; object-position: top; }
+.paisagens img { aspect-ratio: 3 / 2; }
+.paisagens img[src*="dublin"] { object-position: right; }
+.galeria-grid figcaption, .memorial figcaption { margin-top: 14px; font-family: 'EB Garamond', serif; font-size: 1.15rem; line-height: 1.4; }
+.galeria-grid .credito, .memorial .credito { margin-top: 4px; }
+.memorial { max-width: 800px; margin: 0 auto 90px; text-align: center; }
+@media (max-width: 768px) { .galeria-grid { grid-template-columns: 1fr; max-width: 460px; margin-left: auto; margin-right: auto; } }

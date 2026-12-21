@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="800" height="600" role="img" aria-label="Espada diante de um escudo">
+  <defs><radialGradient id="luz" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#2b2619"/><stop offset="1" stop-color="#080808"/></radialGradient></defs>
+  <rect width="400" height="300" fill="url(#luz)"/>
+  <g fill="none" stroke="#d4af37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M130 70q70 25 140 0v80q0 65-70 100q-70-35-70-100z"/><path d="M145 88q55 17 110 0v62q0 52-55 82q-55-30-55-82z" stroke-width="1.2"/><path fill="#14110a" d="M192 62l8-32 8 32v128h-16z"/><path d="M165 190h70M200 190v45M200 48v130"/><circle cx="200" cy="243" r="8" fill="#14110a"/>
+  </g>
+</svg>

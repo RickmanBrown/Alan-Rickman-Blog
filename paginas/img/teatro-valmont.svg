@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="800" height="600" role="img" aria-label="Carta lacrada e pena">
+  <defs><radialGradient id="luz" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#2b2619"/><stop offset="1" stop-color="#080808"/></radialGradient></defs>
+  <rect width="400" height="300" fill="url(#luz)"/>
+  <g fill="none" stroke="#d4af37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M95 120h170v115H95zM95 120l85 65 85-65M95 235l62-68M265 235l-62-68"/><circle cx="180" cy="188" r="15" fill="#14110a"/><path d="M173 182l7 13 7-13"/><path fill="#14110a" d="M255 145Q265 75 320 40q5 75-65 105z"/><path d="M235 172l70-104M268 122l26-8M280 104l24-8"/>
+  </g>
+</svg>

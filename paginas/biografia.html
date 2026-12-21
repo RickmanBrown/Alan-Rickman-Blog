@@ -4,6 +4,9 @@
 <head>
   <meta charset="UTF-8">
   <title>Biografia - Rickman</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Beau+Rivage&family=Cinzel:wght@400..900&family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="A trajetória de Alan Rickman: do design gráfico nos palcos londrinos ao estrelato eterno no cinema.">
@@ -11,13 +14,18 @@
 
 <body>
 
-  <header class="menu fixo">
+  <header class="menu fixo" id="menu">
     <a href="index.html" class="logo">RICKMAN</a>
+    <button class="hamburguer" id="hamburguer" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
 
-    <nav class="nav">
+    <nav class="nav" id="nav">
       <ul>
         <li><a href="index.html">Início</a></li>
-        <li><a href="biografia.html">Biografia</a></li>
+        <li><a href="biografia.html" aria-current="page">Biografia</a></li>
         <li><a href="cinema.html">Cinema</a></li>
         <li><a href="teatro.html">Teatro</a></li>
         <li><a href="curiosidades.html">Curiosidades</a></li>
@@ -37,9 +45,10 @@
       
       <div class="bio-coluna-foto">
         <div class="bio-foto-wrapper">
-          <img src="img/alan-rickman-bio.jpg" alt="Retrato em preto e branco de Alan Rickman" class="bio-foto">
+          <img src="img/alan-rickman-bio.jpg" alt="Retrato de Alan Rickman em Nova York" class="bio-foto">
         </div>
         <p class="foto-legenda">"O talento é um acidente de genes — e uma responsabilidade."</p>
+        <small class="credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:Alan_Rickman_after_Seminar_(3).jpg">Marie-Lan Nguyen</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, redimensionada</small>
       </div>
 
       <div class="bio-coluna-texto">
@@ -47,7 +56,7 @@
         <article class="bio-bloco">
           <h2>Primeiros Anos e a Alma de Designer</h2>
           <p>
-            Alan Sidney Patrick Rickman nasceu em Acton, uma área operária do oeste de Londres, no dia 21 de fevereiro de 1946. Vindo de uma família de classe trabalhadora de raízes metodistas e católicas, ele enfrentou a perda precoce do pai aos oito anos de idade. Desde cedo, Alan demonstrou uma sensibilidade artística aguçada, destacando-se na caligrafia e na pintura em aquarela.
+            Alan Sidney Patrick Rickman nasceu no oeste de Londres, no dia 21 de fevereiro de 1946, e cresceu em Acton. Vindo de uma família de classe trabalhadora de raízes metodistas e católicas, ele enfrentou a perda precoce do pai aos oito anos de idade. Desde cedo, Alan demonstrou uma sensibilidade artística aguçada, destacando-se na caligrafia e na pintura em aquarela.
           </p>
           <p>
             Curiosamente, a atuação não foi sua primeira escolha profissional. Ele estudou no Chelsea College of Art and Design e, mais tarde, obteve seu mestrado no renomado Royal College of Art. Juntamente com alguns amigos, abriu uma empresa de design gráfico chamada <i>Graphiti</i>. O negócio foi bem-sucedido por vários anos, mas a paixão silenciosa pelo teatro nunca o abandonou.
@@ -57,7 +66,7 @@
         <article class="bio-bloco">
           <h2>A Transição Tardia para os Palcos</h2>
           <p>
-            Aos 26 Relutantes anos, Rickman decidiu que precisava arriscar tudo pela atuação. Ele escreveu para a Royal Academy of Dramatic Art (RADA) solicitando uma audição e foi aceito. Para sustentar seus estudos na prestigiada instituição, trabalhou como camareiro de teatro para outros atores.
+            Aos 26 anos, Rickman decidiu que precisava arriscar tudo pela atuação. Ele escreveu para a Royal Academy of Dramatic Art (RADA) solicitando uma audição e foi aceito. Para sustentar seus estudos na prestigiada instituição, trabalhou como camareiro de teatro para outros atores.
           </p>
           <p>
             Após se formar, ele mergulhou no teatro experimental e clássico britânico. Passou anos refinando sua técnica em companhias de repertório antes de ingressar na prestigiada Royal Shakespeare Company (RSC). Sua grande virada teatral veio em 1985 como o sedutor e cruel Vicomte de Valmont na adaptação de <i>Les Liaisons Dangereuses</i> (As Ligações Perigosas). Sua performance hipnótica na Broadway lhe rendeu uma indicação ao Tony Award e chamou a atenção dos produtores de Hollywood.
@@ -107,14 +116,47 @@
       </div>
 
     </section>
+
+    <section class="galeria" aria-labelledby="titulo-galeria">
+      <h2 class="titulo-secao" id="titulo-galeria">Galeria</h2>
+      <div class="galeria-grid retratos">
+        <figure>
+          <img src="img/galeria-2007-tribeca.jpg" alt="Alan Rickman de paletó preto e camisa branca">
+          <figcaption>Festival de Tribeca, 2007<small class="credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:Alan_Rickman_by_David_Shankbone_-_2.jpg">David Shankbone e Suzelfe</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+        </figure>
+        <figure>
+          <img src="img/galeria-2011-brooklyn.jpg" alt="Alan Rickman de jaqueta escura, olhando para o lado">
+          <figcaption>Brooklyn, janeiro de 2011<small class="credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:Alan_Rickman_BAM_2011-01-15_n2.jpg">Marie-Lan Nguyen</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></small></figcaption>
+        </figure>
+        <figure>
+          <img src="img/galeria-2011-inverno.jpg" alt="Alan Rickman sorrindo, de cachecol">
+          <figcaption>Com o público após <i>John Gabriel Borkman</i>, 2011<small class="credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:Alan_Rickman_January_2011.jpg">Marie-Lan Nguyen</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small></figcaption>
+        </figure>
+      </div>
+      <div class="galeria-grid paisagens">
+        <figure>
+          <img src="img/galeria-2011-autografos.jpg" alt="Alan Rickman de perfil, dando autógrafos à noite">
+          <figcaption>Autógrafos na saída do teatro, 2011<small class="credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:Alan_Rickman_at_BAM_-10.jpg">Marie-Lan Nguyen</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small></figcaption>
+        </figure>
+        <figure>
+          <img src="img/galeria-2014-toronto.jpg" alt="Alan Rickman de braços cruzados ao lado de Kate Winslet, que fala ao microfone">
+          <figcaption>Com Kate Winslet no Festival de Toronto, 2014<small class="credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:Kate_Winslet%2C_Alan_Rickman_2014_TIFF.png">cybermelli</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></small></figcaption>
+        </figure>
+        <figure>
+          <img src="img/galeria-2015-dublin.jpg" alt="Alan Rickman falando durante uma entrevista">
+          <figcaption>Festival de Dublin, 2015<small class="credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:Alan_Rickman_2015_01.png">Dublin International Film Festival</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></small></figcaption>
+        </figure>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="footer-content">
-      <p>"When I'm 80 years old and sitting in my rocking chair, I'll be reading Harry Potter. And my family will say to me, 'After all this time?' And I will say, 'Always.'"</p>
+      <p>"You only speak because you wish to respond to something you've heard."</p>
       <small>&copy; 2026 Tributo a Alan Rickman.</small>
     </div>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
