@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A quiz about Alan Rickman and the characters he played on screen.">
+  <title>Quiz - Rickman</title>
+  <script>try{var t=localStorage.getItem("tema")}catch(e){}document.documentElement.dataset.tema=t||(matchMedia("(prefers-color-scheme: dark)").matches?"escuro":"claro")</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..600;1,400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="alternate" hreflang="pt-BR" href="../quiz.html">
+  <link rel="alternate" hreflang="en" href="../en/quiz.html">
+  <link rel="alternate" hreflang="de" href="../de/quiz.html">
+</head>
+
+<body>
+
+  <header class="menu" id="menu">
+    <div class="menu-inner">
+      <a href="index.html" class="logo">Rickman</a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="biografia.html">Biography</a></li>
+          <li><a href="cinema.html">Film</a></li>
+          <li><a href="teatro.html">Theatre</a></li>
+          <li><a href="curiosidades.html">Trivia</a></li>
+          <li><a href="comunidade.html">Legacy</a></li>
+          <li><a href="quiz.html" aria-current="page">Quiz</a></li>
+        </ul>
+      </nav>
+
+      <nav class="idiomas" aria-label="Language">
+        <a href="../quiz.html" hreflang="pt-BR" lang="pt-BR" aria-label="Português">PT</a>
+        <a href="quiz.html" hreflang="en" lang="en" aria-label="English" aria-current="true">EN</a>
+        <a href="../de/quiz.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+      </nav>
+
+      <div class="menu-acoes">
+        <button class="tema-botao" id="tema-botao" type="button" aria-label="Switch to dark mode">
+          <svg class="icone-lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icone-sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="hamburguer" id="hamburguer" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="cinema-main">
+
+    <div class="cinema-header">
+      <h1>Quiz</h1>
+      <p class="cinema-intro">How much do you know about Alan Rickman and the characters he played? Pick a film or play with all of them.</p>
+    </div>
+
+    <div class="quiz-filtros" id="quiz-filtros" role="group" aria-label="Choose the quiz topic"></div>
+
+    <section class="quiz" id="quiz" aria-label="Quiz question">
+      <noscript><p>The quiz needs JavaScript to work.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>“Turn to page 394.”</p>
+    <small>© 2026 A tribute to Alan Rickman.</small>
+  </footer>
+
+  <script src="../quiz/en.js"></script>
+  <script src="../script.js"></script>
+</body>
+
+</html>
